@@ -12,8 +12,8 @@ mali-3w-2023-small.xlsx: 2437269 -> 382155 bytes (-84.3%), 6.3 s
 ```
 
 O Excel grava no arquivo o nome de cada célula: `A1`, `B1`, `C1` e assim por diante. O padrão diz que ele é opcional, porque
-uma célula sem nome fica à direita da anterior. No arquivo comprimido, esses nomes costumam ser mais da metade dos bytes. O
-leancell tira os que dá para deduzir, e o Excel abre o resultado normalmente.
+uma célula sem nome fica à direita da anterior. Em um arquivo cheio de números, esses nomes podem ser mais da metade dos
+bytes comprimidos. O leancell tira os que dá para deduzir, e o Excel abre o resultado normalmente.
 
 ## Resultados
 

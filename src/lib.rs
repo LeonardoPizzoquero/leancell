@@ -1,8 +1,8 @@
 //! leancell makes Excel files (.xlsx, .xlsm) smaller without changing what is in them.
 //!
 //! Excel writes the name of every cell (`A1`, `B1`, ...) in the file, although the standard makes it optional: a cell
-//! without a name stands to the right of the one before. In a compressed sheet these names are often more than half of
-//! the bytes. leancell removes the ones that can be worked out, and a few other things that Excel makes again.
+//! without a name stands to the right of the one before. In a file full of numbers these names can be more than half of
+//! the compressed bytes. leancell removes the ones that can be worked out, and a few other things that Excel makes again.
 //!
 //! ```no_run
 //! let old = std::fs::read("report.xlsx")?;

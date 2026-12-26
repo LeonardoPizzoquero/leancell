@@ -12,8 +12,8 @@ mali-3w-2023-small.xlsx: 2437269 -> 382155 bytes (-84.3%), 6.3 s
 ```
 
 Excel writes the name of every cell in the file: `A1`, `B1`, `C1`, and so on. The standard makes it optional, because a cell
-without a name stands to the right of the one before. In the compressed file, these names are often more than half of the
-bytes. leancell removes the ones that can be worked out, and Excel opens the result as usual.
+without a name stands to the right of the one before. In a file full of numbers, these names can be more than half of the
+compressed bytes. leancell removes the ones that can be worked out, and Excel opens the result as usual.
 
 ## Results
 
