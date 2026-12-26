@@ -1,0 +1,38 @@
+[workspace]
+members = ["python"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+authors = ["Leonardo Pizzoquero"]
+license = "MIT"
+repository = "https://github.com/LeonardoPizzoquero/leancell"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[package]
+name = "leancell"
+description = "Makes Excel files (.xlsx) smaller without changing what is in them"
+keywords = ["excel", "xlsx", "compression", "spreadsheet", "cli"]
+categories = ["compression", "command-line-utilities"]
+include = ["src/**", "tests/**", "Cargo.toml", "README.md", "LICENSE"]
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+zip = { version = "6", default-features = false, features = ["deflate-flate2", "deflate-zopfli"] }
+flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
+
+[lints]
+workspace = true
+
+[profile.release]
+codegen-units = 1
+lto = "fat"

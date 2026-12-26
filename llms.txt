@@ -1,0 +1,31 @@
+# leancell
+
+> Makes Excel files (.xlsx, .xlsm) smaller without changing what is in them. Typical saving on real workbooks: 43%.
+> The original is never changed, and the result is compared with it before it is written.
+
+## Use it when
+
+- a workbook is sent, published or stored, or a web application returns .xlsx files;
+- an e-mail or upload limit is in the way.
+
+Do not use it for files that ExcelJS reads (it needs the name of every cell), or for files that people edit every day: Excel
+writes the names back when it saves.
+
+## Command
+
+leancell FILE... [-o OUTPUT] [--fast] [--all-names] [--force] [--json]
+
+- default output: report.xlsx becomes report-small.xlsx; an existing output needs --force
+- --json prints one object per file: file, output, bytes_before, bytes_after, sheets, sheets_kept, signed, unchanged, seconds
+- exit code: 0 every file worked, 1 some failed, 2 the command is wrong
+
+## Library (Python)
+
+pip install leancell
+leancell.shrink(source, target=None, *, fast=False, all_names=False) -> Report
+leancell.shrink_bytes(data, *, fast=False, all_names=False) -> (bytes, Report)
+Report: path, bytes_before, bytes_after, saving, sheets, sheets_kept, signed, unchanged
+
+## Library (Rust)
+
+leancell::shrink(&[u8], &Options) -> Result<(Vec<u8>, Report), Error>

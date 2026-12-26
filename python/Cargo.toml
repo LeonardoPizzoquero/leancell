@@ -1,0 +1,22 @@
+[package]
+name = "leancell-python"
+description = "Python bindings of leancell"
+publish = false
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lib]
+name = "_leancell"
+crate-type = ["cdylib"]
+doc = false
+
+[dependencies]
+leancell = { path = ".." }
+pyo3 = { version = "0.29", features = ["abi3-py311"] }
+
+[lints]
+workspace = true
