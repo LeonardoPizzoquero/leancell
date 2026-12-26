@@ -1,0 +1,21 @@
+[package]
+name = "leancell-web"
+description = "leancell for the browser"
+publish = false
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+leancell = { path = "../.." }
+# The version of the wasm-bindgen tool in web/scripts/build-wasm.sh must be the same.
+wasm-bindgen = "=0.2.131"
+
+[lints.rust]
+missing_docs = "warn"

@@ -1,5 +1,5 @@
 [workspace]
-members = ["python"]
+members = ["python", "web/wasm"]
 
 [workspace.package]
 version = "0.1.0"

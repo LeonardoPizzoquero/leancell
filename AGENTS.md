@@ -18,6 +18,7 @@ returns it.
 | `cargo test --release` | Rust tests |
 | `pip install -e ".[dev]"` then `pytest` | Python tests; install again after a change in Rust |
 | `ruff check . && ruff format --check . && mypy` | Python lint, formatting, types |
+| `cd web && npm ci && npm run wasm`, then `npm run format:check`, `lint`, `typecheck`, `test`, `build` | the site |
 | `pwsh tests/excel.ps1 OLD_FOLDER NEW_FOLDER` | Excel itself sees the same workbooks (Windows with Excel) |
 
 Run the last one on real workbooks after any change to `src/sheet.rs` or `src/package.rs`. It starts its own Excel, invisible and
@@ -33,6 +34,7 @@ with macros off. On Windows, set `CARGO_TARGET_DIR` to a short path if the linke
 | `src/cli.rs` | the command |
 | `python/` | bindings, Python API and their tests |
 | `tests/excel.ps1` | the comparison in Excel |
+| `web/` | the site: `web/wasm` compiles the library for the browser, `web/src` is the page ([design](web/DESIGN.md)) |
 
 ## Conventions
 

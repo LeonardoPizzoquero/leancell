@@ -15,6 +15,8 @@ Excel writes the name of every cell in the file: `A1`, `B1`, `C1`, and so on. Th
 without a name stands to the right of the one before. In a file full of numbers, these names can be more than half of the
 compressed bytes. leancell removes the ones that can be worked out, and Excel opens the result as usual.
 
+**In the browser:** [leancell.leonardopizzoquero.dev](https://leancell.leonardopizzoquero.dev). The files are not uploaded.
+
 ## Results
 
 49 real workbooks from eight open-data portals, which the program had never seen, measured once with a frozen version:

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://leancell.leonardopizzoquero.dev/sitemap.xml

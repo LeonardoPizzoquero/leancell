@@ -15,6 +15,8 @@ O Excel grava no arquivo o nome de cada célula: `A1`, `B1`, `C1` e assim por di
 uma célula sem nome fica à direita da anterior. Em um arquivo cheio de números, esses nomes podem ser mais da metade dos
 bytes comprimidos. O leancell tira os que dá para deduzir, e o Excel abre o resultado normalmente.
 
+**No navegador:** [leancell.leonardopizzoquero.dev](https://leancell.leonardopizzoquero.dev). Os arquivos não são enviados.
+
 ## Resultados
 
 49 planilhas reais de oito portais de dados abertos, que o programa nunca tinha visto, medidas uma única vez com uma versão
